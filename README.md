@@ -8,7 +8,7 @@ An AI-powered student alertness monitoring system that helps improve study produ
 
 > Replace the link below with your deployed Netlify URL.
 
-**https://your-netlify-url.netlify.app**
+**https://studydostlandingpage.netlify.app**
 
 ---
 
